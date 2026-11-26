@@ -10,6 +10,7 @@ use Illuminate\Notifications\Notifiable;
 
 class User extends Authenticatable
 {
+    public function projects() { return $this->hasMany(Project::class); }
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
 
